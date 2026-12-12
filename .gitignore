@@ -1,0 +1,23 @@
+# Go build artifacts
+/plotfig
+*.test
+*.out
+
+# LaTeX / coursework document (kept out of this repo)
+/main.aux
+/main.fdb_latexmk
+/main.fls
+/main.log
+/main.out
+/main.pdf
+/main.tex
+/main.toc
+/images/
+/img/
+/shpargalka.md
+
+# Runtime logs
+/log.txt
+
+# Tooling
+/.nessy/
